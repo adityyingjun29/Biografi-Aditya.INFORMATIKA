@@ -1,1 +1,0 @@
-# Biografi-Aditya.INFORMATIKA
